@@ -1,0 +1,20 @@
+{
+  "name": "graphene_directives",
+  "package": "graphene-directives",
+  "version": "1.0.0",
+  "title": "مكتبة graphene_directives للغة APL",
+  "description": "مكتبة graphene_directives للغة APL. كلمات عربية للغة APL تلف حزمة graphene_directives.",
+  "entry": "graphene_directives_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graphene-directives"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graphene_directives"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graphene_directives"
+}
